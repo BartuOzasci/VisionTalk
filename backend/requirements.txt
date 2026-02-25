@@ -1,0 +1,8 @@
+torch
+torchvision
+transformers
+Pillow
+fastapi
+uvicorn[standard]
+python-multipart
+deep-translator
